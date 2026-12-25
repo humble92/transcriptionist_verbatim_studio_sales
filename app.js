@@ -1,6 +1,6 @@
 // Cloudflare R2 public download base URL (no trailing slash).
 // Example: 'https://downloads.verbatimstudio.app/latest' or 'https://pub-xxxx.r2.dev/latest'
-const DOWNLOAD_BASE_URL = 'https://downloads.verbatimstudio.app/latest';
+const DOWNLOAD_BASE_URL = 'https://verbatim-downloads.ninefruits.work/latest';
 
 // Optional: Once you upload the v3 promo videos to YouTube, paste the embed URLs here
 // (e.g. 'https://www.youtube.com/embed/YOUR_VIDEO_ID') to render YouTube iframes instead of local MP4s.

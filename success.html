@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Thank You — Verbatim Studio Pro License</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .success-wrap {
+      padding: 64px 0 88px;
+      max-width: 780px;
+      margin-inline: auto;
+    }
+    .success-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 24px;
+    }
+    .success-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid color-mix(in srgb, var(--emerald) 40%, transparent);
+    }
+    .success-card h1 {
+      margin: 0;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .success-lead {
+      margin: 0;
+      color: var(--text-sub);
+      font-size: 16px;
+    }
+    .steps-list {
+      display: grid;
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .step-item {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 15px;
+    }
+    .step-item h2 {
+      margin: 0 0 4px 0;
+      font-size: 16px;
+    }
+    .step-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+    .checkout-ref {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      word-break: break-all;
+    }
+    .success-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Verbatim Studio Home">
+        <span class="brand-icon" aria-hidden="true">🎙️</span>
+        <span class="brand-text">
+          <strong>Verbatim Studio</strong>
+          <small data-i18n="brandTag">Desktop QA Workbench</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+        <a href="./index.html" class="btn btn-outline btn-sm" data-i18n="backHome">← Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container success-wrap">
+    <section class="success-card" aria-labelledby="success-title">
+      <span class="success-badge" data-i18n="badge">✓ Payment Confirmed</span>
+      <h1 id="success-title" data-i18n="title">Welcome to Verbatim Studio Pro!</h1>
+      <p class="success-lead" data-i18n="lead">
+        Thank you for your purchase. Your Polar.sh license key has been sent to your email and is also available anytime in the Customer Portal.
+      </p>
+
+      <ol class="steps-list">
+        <li class="step-item">
+          <span class="step-num">1</span>
+          <div>
+            <h2 data-i18n="s1Title">Copy your License Key (VS-...)</h2>
+            <p data-i18n="s1Desc">Check your confirmation email from Polar.sh or open the Customer Portal to copy your license key.</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">2</span>
+          <div>
+            <h2 data-i18n="s2Title">Download &amp; Install Verbatim Studio</h2>
+            <p data-i18n="s2Desc" style="margin-bottom: 10px;">Choose the installer for your operating system:</p>
+            <div class="download-os-grid">
+              <a class="btn btn-outline download-os-btn" id="dl-mac" data-os="mac" href="https://verbatim-downloads.ninefruits.work/latest/Verbatim-Studio-mac.dmg" download>
+                <span> macOS</span>
+                <small>.dmg</small>
+              </a>
+              <a class="btn btn-outline download-os-btn" id="dl-win" data-os="win" href="https://verbatim-downloads.ninefruits.work/latest/Verbatim-Studio-win.exe" download>
+                <span>⊞ Windows</span>
+                <small>.exe</small>
+              </a>
+              <a class="btn btn-outline download-os-btn" id="dl-linux" data-os="linux" href="https://verbatim-downloads.ninefruits.work/latest/Verbatim-Studio-linux.AppImage" download>
+                <span>🐧 Linux</span>
+                <small>.AppImage</small>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">3</span>
+          <div>
+            <h2 data-i18n="s3Title">Activate inside the app</h2>
+            <p data-i18n="s3Desc">Open Verbatim Studio, click <strong>Free Trial (3m)</strong> in the top bar, paste your <code>VS-...</code> key, and click <strong>Activate License</strong> to unlock unlimited transcription.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div id="checkout-ref" class="checkout-ref" hidden></div>
+
+      <div class="success-actions">
+        <a class="btn btn-primary btn-lg" href="https://polar.sh/ninefruits/portal" target="_blank" rel="noopener noreferrer" data-i18n="portalBtn">
+          Open Customer Portal →
+        </a>
+        <a class="btn btn-outline btn-lg" href="./index.html" data-i18n="homeBtn">
+          Return to Verbatim Studio
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const DICT = {
+      en: {
+        brandTag: 'Desktop QA Workbench',
+        backHome: '← Back to Home',
+        badge: '✓ Payment Confirmed',
+        title: 'Welcome to Verbatim Studio Pro!',
+        lead: 'Thank you for your purchase. Your Polar.sh license key has been sent to your email and is also available anytime in the Customer Portal.',
+        s1Title: 'Copy your License Key (VS-...)',
+        s1Desc: 'Check your confirmation email from Polar.sh or open the Customer Portal to copy your license key.',
+        s2Title: 'Download & Install Verbatim Studio',
+        s2Desc: 'Choose the installer for your operating system:',
+        s3Title: 'Activate inside the app',
+        s3Desc: 'Open Verbatim Studio, click <strong>Free Trial (3m)</strong> in the top bar, paste your <code>VS-...</code> key, and click <strong>Activate License</strong> to unlock unlimited transcription.',
+        portalBtn: 'Open Customer Portal →',
+        homeBtn: 'Return to Verbatim Studio',
+      },
+      ko: {
+        brandTag: '데스크톱 녹취 QA 워크벤치',
+        backHome: '← 홈으로 돌아가기',
+        badge: '✓ 결제 완료',
+        title: 'Verbatim Studio Pro 구매를 환영합니다!',
+        lead: '결제가 정상 완료되었습니다. 발급된 Polar.sh 라이선스 키는 이메일로 발송되었으며, 아래 고객 포털에서도 언제든 다시 확인하실 수 있습니다.',
+        s1Title: '라이선스 키(VS-...) 복사하기',
+        s1Desc: 'Polar.sh 주문 확인 이메일 또는 고객 포털에서 라이선스 키를 복사하세요.',
+        s2Title: 'Verbatim Studio 설치 파일 다운로드',
+        s2Desc: '사용 중인 운영체제용 설치 파일을 내려받아 설치하세요:',
+        s3Title: '앱에서 라이선스 활성화하기',
+        s3Desc: '앱 실행 후 상단의 <strong>Free Trial (3m)</strong> 버튼을 누르고, 복사한 <code>VS-...</code> 키를 입력해 <strong>Activate License</strong>를 클릭하면 무제한 Pro 기능이 즉시 해제됩니다.',
+        portalBtn: 'Polar 고객 포털 열기 →',
+        homeBtn: '홈페이지로 돌아가기',
+      },
+    };
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      const d = DICT[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.getAttribute('data-i18n');
+        if (k && d[k]) el.innerHTML = d[k];
+      });
+      document.querySelectorAll('.lang-btn').forEach((b) => {
+        b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.lang-btn').forEach((b) => {
+        b.addEventListener('click', () => setLang(b.dataset.lang));
+      });
+
+      const ua = (navigator.userAgent || '').toLowerCase();
+      const detected = ua.includes('mac') ? 'mac' : ua.includes('win') ? 'win' : ua.includes('linux') ? 'linux' : 'mac';
+      document.querySelectorAll('.download-os-btn').forEach((btn) => {
+        btn.classList.toggle('recommended', btn.dataset.os === detected);
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const checkoutId = params.get('checkout_id');
+      if (checkoutId) {
+        const box = document.getElementById('checkout-ref');
+        box.hidden = false;
+        box.textContent = `Checkout Reference: ${checkoutId}`;
+      }
+
+      const init = navigator.language && navigator.language.toLowerCase().startsWith('ko') ? 'ko' : 'en';
+      setLang(init);
+    });
+  </script>
+</body>
+</html>
