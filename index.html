@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Verbatim Studio — Cross-platform desktop transcription & speaker diarization QA workbench for macOS, Windows, and Linux. Run 100% offline with Apple Silicon MLX & WhisperX, or bring your own API keys." />
+  <title>Verbatim Studio — Cross-Platform Offline &amp; BYOK Transcription QA Workbench</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Verbatim Studio Home">
+        <span class="brand-icon" aria-hidden="true">🎙️</span>
+        <span class="brand-text">
+          <strong>Verbatim Studio</strong>
+          <small data-i18n="brandTag">Desktop QA Workbench</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features" data-i18n="navFeatures">Workbench</a>
+        <a href="#engines" data-i18n="navEngines">Engines</a>
+        <a href="#calculator" data-i18n="navCalculator">ROI Calculator</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="header-demo-btn" data-i18n="ctaDemo">
+          Try Free Demo
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="os-badges" aria-label="Supported Operating Systems">
+          <span class="os-pill"> macOS (Apple Silicon &amp; Intel)</span>
+          <span class="os-pill">⊞ Windows 10 / 11</span>
+          <span class="os-pill">🐧 Linux (AppImage / .deb)</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n="heroTitle">
+          High-Stakes Transcription.<br />Zero Cloud Lock-In. Built for Verification.
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="heroSub">
+          Turn pre-recorded audio and video into verified, speaker-diarized transcripts on macOS, Windows, and Linux.
+          Run <strong>100% offline</strong> on Apple Silicon MLX &amp; WhisperX, or connect your own AssemblyAI, Deepgram, OpenAI, and Google STT keys — then export court-ready DOCX, PDF, and TXT.
+        </p>
+
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-primary btn-lg" id="hero-demo-btn" data-i18n="heroCtaPrimary">
+            Download Free Demo
+          </button>
+          <a href="#video-tour" class="btn btn-outline btn-lg" data-i18n="heroCtaSecondary">
+            ▶ Watch Product Tour
+          </a>
+        </div>
+
+        <p class="hero-trust" data-i18n="heroTrust">
+          No credit card required · Includes interactive English Legal &amp; Korean-English audio demos · API keys encrypted via OS Keychain
+        </p>
+
+        <!-- Embedded Promo Video Showcase -->
+        <div class="video-stage" id="video-tour">
+          <div class="window-chrome">
+            <span class="wdot r"></span>
+            <span class="wdot y"></span>
+            <span class="wdot g"></span>
+            <span class="window-label" id="video-caption-label">
+              Verbatim Studio — Product Tour (English · 1080p HD)
+            </span>
+          </div>
+          <div class="video-frame" id="video-container">
+            <video
+              id="promo-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="./assets/screenshots/02_workbench_legal_en.png"
+            >
+              <source id="promo-video-src" src="./assets/videos/verbatim-studio-promo-en-v3.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem vs Solution Contrast -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="compareEyebrow">WHY VERBATIM STUDIO</span>
+          <h2 data-i18n="compareTitle">Stop Paying $10/Hour to Upload Confidential Audio</h2>
+          <p data-i18n="compareSub">
+            Built for legal transcriptionists, researchers, journalists, and teams who need verified accuracy without recurring cloud markups.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card compare-old">
+            <h3 data-i18n="oldTitle">Typical Cloud Transcription SaaS</h3>
+            <p class="compare-price" data-i18n="oldPrice">$10 / hour <span>or $50–$100/mo forever</span></p>
+            <ul>
+              <li data-i18n="oldItem1">Confidential legal &amp; client recordings must be uploaded to third-party servers</li>
+              <li data-i18n="oldItem2">Locked into a single AI model and pricing tier</li>
+              <li data-i18n="oldItem3">Basic web text box — missing synchronized QA playback &amp; loop review</li>
+              <li data-i18n="oldItem4">No client house rules or native MS Word margin line numbers</li>
+            </ul>
+          </article>
+
+          <article class="compare-card compare-new">
+            <h3 data-i18n="newTitle">Verbatim Studio Desktop Workbench</h3>
+            <p class="compare-price" data-i18n="newPrice">$0 Offline <span>or $0.18–$0.36/hr Direct API</span></p>
+            <ul>
+              <li data-i18n="newItem1">100% local offline AI on macOS (Apple Silicon MLX) &amp; Windows/Linux (WhisperX)</li>
+              <li data-i18n="newItem2">API-Agnostic BYOK: switch between AssemblyAI, Deepgram, OpenAI &amp; Google STT anytime</li>
+              <li data-i18n="newItem3">Audio-synced QA workbench: click timestamps, 0.75x–2x speed, Loop Turn &amp; keyboard shortcuts</li>
+              <li data-i18n="newItem4">Line-by-line QA verification, Client House Rules &amp; court-ready DOCX, PDF, TXT exports</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Feature Explorer -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="featEyebrow">INSIDE THE WORKBENCH</span>
+          <h2 data-i18n="featTitle">Designed for Human-in-the-Loop Verification</h2>
+          <p data-i18n="featSub">
+            AI generates the first draft in seconds. Verbatim Studio gives professionals every tool needed to verify every speaker, timestamp, and word.
+          </p>
+        </div>
+
+        <div class="feature-tabs" role="tablist" aria-label="Product Features">
+          <button type="button" role="tab" class="ftab" data-tab="qa" aria-selected="true" data-i18n="tabQa">
+            1. Audio-Synced QA Workbench
+          </button>
+          <button type="button" role="tab" class="ftab" data-tab="local" aria-selected="false" data-i18n="tabLocal">
+            2. 100% Local Offline AI
+          </button>
+          <button type="button" role="tab" class="ftab" data-tab="rules" aria-selected="false" data-i18n="tabRules">
+            3. Client House Rules
+          </button>
+          <button type="button" role="tab" class="ftab" data-tab="bilingual" aria-selected="false" data-i18n="tabBilingual">
+            4. 99+ Languages &amp; Bilingual
+          </button>
+          <button type="button" role="tab" class="ftab" data-tab="export" aria-selected="false" data-i18n="tabExport">
+            5. Court-Ready DOCX / PDF / TXT
+          </button>
+        </div>
+
+        <div class="feature-showcase">
+          <div class="feature-copy" id="feature-copy">
+            <h3 id="feature-heading">Audio-Synced Legal &amp; Pro QA Workbench</h3>
+            <p id="feature-desc"></p>
+            <ul class="feature-bullets" id="feature-bullets"></ul>
+          </div>
+          <div class="feature-preview">
+            <div class="window-chrome">
+              <span class="wdot r"></span>
+              <span class="wdot y"></span>
+              <span class="wdot g"></span>
+              <span class="window-label" id="feature-win-label">Verbatim Studio</span>
+            </div>
+            <img
+              id="feature-img"
+              src="./assets/screenshots/02_workbench_legal_en.png"
+              alt="Verbatim Studio QA Workbench screenshot"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vendor-Agnostic Engines Section -->
+    <section class="section" id="engines">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="engEyebrow">API-AGNOSTIC + LOCAL OFFLINE</span>
+          <h2 data-i18n="engTitle">6 Transcription &amp; Diarization Engines in One App</h2>
+          <p data-i18n="engSub">
+            Pick the best engine for each job — local GPU for confidential cases, or direct cloud APIs for long multi-speaker hearings.
+          </p>
+        </div>
+
+        <div class="engine-grid">
+          <article class="engine-card featured">
+            <div class="engine-top">
+              <h3>Local MLX Whisper</h3>
+              <span class="tag tag-emerald"> macOS · $0/hr</span>
+            </div>
+            <p data-i18n="engMlx">Apple Silicon Metal GPU acceleration + pyannote.audio local speaker diarization. One-click auto-install built right into Settings.</p>
+          </article>
+
+          <article class="engine-card featured">
+            <div class="engine-top">
+              <h3>Local WhisperX</h3>
+              <span class="tag tag-blue">Win / Linux / Mac · $0/hr</span>
+            </div>
+            <p data-i18n="engWx">Cross-platform offline Whisper + word-level alignment + pyannote diarization on CUDA GPU or CPU. One-click auto-install included.</p>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-top">
+              <h3>AssemblyAI</h3>
+              <span class="tag">~$0.17–$0.23/hr</span>
+            </div>
+            <p data-i18n="engAai">Industry-leading accuracy on 1hr+ legal proceedings, rapid speaker turns, and custom keyterm prompting.</p>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-top">
+              <h3>Deepgram Nova-3</h3>
+              <span class="tag">$200 Free Credit</span>
+            </div>
+            <p data-i18n="engDg">Ultra-fast batch processing with native speaker diarization and natural multilingual code-switching.</p>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-top">
+              <h3>OpenAI Audio</h3>
+              <span class="tag">$0.36/hr · Auto-Chunk</span>
+            </div>
+            <p data-i18n="engOai">gpt-4o-transcribe-diarize for natural Korean/English context. Files over 24 MB are automatically chunked via ffmpeg.</p>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-top">
+              <h3>Google Cloud STT V2</h3>
+              <span class="tag">$0.18/hr Batch</span>
+            </div>
+            <p data-i18n="engGcp">Chirp 3 multilingual accuracy across 125+ accents with Dynamic Batch pricing and Service Account JWT auth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI Cost Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="calcEyebrow">INTERACTIVE ROI CALCULATOR</span>
+          <h2 data-i18n="calcTitle">See How Much You Save Every Year</h2>
+          <p data-i18n="calcSub">
+            Drag the slider to match your monthly transcription volume and compare cloud SaaS against Verbatim Studio.
+          </p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-slider-wrap">
+            <label for="hours-slider" class="calc-label">
+              <span data-i18n="calcHoursLabel">Monthly audio / video transcribed:</span>
+              <strong id="hours-value">20 hours / month</strong>
+            </label>
+            <input id="hours-slider" type="range" min="5" max="100" step="5" value="20" />
+            <div class="calc-ticks" aria-hidden="true">
+              <span>5 hrs</span>
+              <span>25 hrs</span>
+              <span>50 hrs</span>
+              <span>75 hrs</span>
+              <span>100 hrs</span>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-box old">
+              <span class="calc-box-label" data-i18n="calcSaasLabel">Cloud SaaS (e.g. Sonix $10/hr)</span>
+              <strong id="saas-year">$2,400 / yr</strong>
+              <small id="saas-month">$200 / mo</small>
+            </div>
+            <div class="calc-box byok">
+              <span class="calc-box-label" data-i18n="calcByokLabel">Verbatim Studio + Direct API ($0.23/hr)</span>
+              <strong id="byok-year">$55 / yr</strong>
+              <small id="byok-month">$4.60 / mo API cost</small>
+            </div>
+            <div class="calc-box local">
+              <span class="calc-box-label" data-i18n="calcLocalLabel">Verbatim Studio + Local Offline AI</span>
+              <strong>$0 / yr</strong>
+              <small data-i18n="calcLocalSub">100% private on your hardware</small>
+            </div>
+          </div>
+
+          <div class="calc-savings-banner" role="status" aria-live="polite">
+            <span id="savings-headline">You save up to $2,345 per year — Verbatim Studio pays for itself in under 2 weeks.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Preview (No Payment Integration Yet) -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="priceEyebrow">SIMPLE, HONEST PRICING</span>
+          <h2 data-i18n="priceTitle">Own It Forever, or Start with an Annual Plan</h2>
+          <p data-i18n="priceSub">
+            Same full Pro workbench across macOS, Windows, and Linux. Checkout activation is launching soon — try the Free Demo today.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-name" data-i18n="tierFreeName">Free Demo</div>
+            <div class="price-amount">$0 <span data-i18n="tierFreeUnit">forever</span></div>
+            <p class="price-desc" data-i18n="tierFreeDesc">Explore the full QA workbench with bundled English Legal &amp; Korean-English audio demos.</p>
+            <ul>
+              <li data-i18n="tierFree1">Interactive neural-voice demo transcripts</li>
+              <li data-i18n="tierFree2">Test synchronized audio playback &amp; Loop Turn</li>
+              <li data-i18n="tierFree3">Preview House Rules &amp; DOCX/PDF/TXT export</li>
+            </ul>
+            <button type="button" class="btn btn-outline pricing-cta" data-tier="Free Demo" data-i18n="tierFreeCta">
+              Download Free Demo
+            </button>
+          </article>
+
+          <article class="price-card popular">
+            <div class="popular-badge" data-i18n="tierPopBadge">Most Popular · Launch Special</div>
+            <div class="price-name" data-i18n="tierLifeName">Pro Lifetime</div>
+            <div class="price-amount">$69 <span class="strike">$89</span> <span data-i18n="tierLifeUnit">one-time</span></div>
+            <p class="price-desc" data-i18n="tierLifeDesc">Pay once, own permanently. Best for legal transcriptionists, researchers &amp; professionals.</p>
+            <ul>
+              <li data-i18n="tierLife1">Unlimited Local MLX (Mac) &amp; WhisperX (Win/Linux)</li>
+              <li data-i18n="tierLife2">Unlimited BYOK (AssemblyAI, Deepgram, OpenAI, Google)</li>
+              <li data-i18n="tierLife3">Unlimited DOCX (line numbers), PDF &amp; TXT exports</li>
+              <li data-i18n="tierLife4">Up to 3 personal devices · v1.x updates included</li>
+            </ul>
+            <button type="button" class="btn btn-primary pricing-cta" data-tier="Pro Lifetime ($69)" data-i18n="tierSoonCta">
+              Get Early Access (Checkout Soon)
+            </button>
+          </article>
+
+          <article class="price-card">
+            <div class="price-name" data-i18n="tierAnnName">Pro Annual</div>
+            <div class="price-amount">$39 <span data-i18n="tierAnnUnit">/ year</span></div>
+            <p class="price-desc" data-i18n="tierAnnDesc">Lower upfront cost for thesis research, short-term projects, or trying Pro for a year.</p>
+            <ul>
+              <li data-i18n="tierAnn1">Every Pro feature unlocked across Mac, Win &amp; Linux</li>
+              <li data-i18n="tierAnn2">All major &amp; minor updates included while active</li>
+              <li data-i18n="tierAnn3">Cancel anytime · 30% student &amp; academic discount</li>
+            </ul>
+            <button type="button" class="btn btn-outline pricing-cta" data-tier="Pro Annual ($39/yr)" data-i18n="tierSoonCta">
+              Get Early Access (Checkout Soon)
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary data-i18n="faq1Q">Does Verbatim Studio work on Windows and Linux, or only macOS?</summary>
+            <p data-i18n="faq1A">It runs natively on macOS (Apple Silicon &amp; Intel), Windows 10/11, and Linux. All 4 cloud APIs work identically on every OS. For 100% offline local AI, macOS uses Apple Silicon MLX (Metal GPU) or WhisperX, while Windows and Linux use WhisperX (CUDA GPU or CPU) — both with one-click setup in Settings.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq2Q">Do I need to install Python manually for local offline mode?</summary>
+            <p data-i18n="faq2A">No. Settings includes a one-click “Auto-Install MLX Env” button on Apple Silicon Macs and an “Auto-Install WhisperX Env” button on Windows, Linux, and Mac. If you prefer cloud APIs, no Python environment is needed at all.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq3Q">How are my API keys and confidential recordings protected?</summary>
+            <p data-i18n="faq3A">All API keys and tokens are encrypted locally via your operating system’s secure keychain (macOS Keychain, Windows DPAPI, Linux libsecret). In Local MLX or WhisperX mode, your audio never leaves your computer.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq4Q">What is the difference between Pro Lifetime ($69) and Pro Annual ($39/yr)?</summary>
+            <p data-i18n="faq4A">Both unlock the exact same Pro features. Pro Lifetime is a one-time purchase with permanent ownership and v1.x updates included (ideal if you plan to use it for 1–2+ years). Pro Annual lowers the upfront cost for short-term projects and automatically includes all future major versions while subscribed.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq5Q">Does PDF &amp; DOCX export handle Korean and English mixed transcripts cleanly?</summary>
+            <p data-i18n="faq5A">Yes. Verbatim Studio uses native OOXML generation for Microsoft Word (.docx) with real legal margin line numbers and Chromium print-to-PDF for crisp English, Korean, and CJK typography without garbled fonts.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Verbatim Studio</strong>
+        <p data-i18n="footerCopy">Cross-platform desktop transcription &amp; speaker diarization QA workbench for macOS, Windows, and Linux.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features" data-i18n="navFeatures">Workbench</a>
+        <a href="#engines" data-i18n="navEngines">Engines</a>
+        <a href="#calculator" data-i18n="navCalculator">ROI Calculator</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native <dialog> for Early Access / Demo Download -->
+  <dialog id="demo-dialog" aria-labelledby="demo-dialog-title">
+    <div class="dialog-head">
+      <h1 id="demo-dialog-title" data-i18n="modalTitle">Download Free Demo &amp; Early Access</h1>
+      <button type="button" class="dialog-close" id="close-demo-dialog" aria-label="Close dialog">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p id="modal-tier-note" class="modal-tier-badge"></p>
+      <p data-i18n="modalDesc">
+        Download the Free Trial installer directly for your operating system (includes interactive English Legal &amp; Korean-English demos + 3-minute preview on your own files). Enter a Polar.sh Pro License Key inside the app anytime to unlock unlimited transcription.
+      </p>
+      <div class="download-os-grid">
+        <a class="btn btn-outline download-os-btn" id="dl-mac" data-os="mac" href="#" download>
+          <span> macOS</span>
+          <small>Verbatim-Studio-mac.dmg</small>
+        </a>
+        <a class="btn btn-outline download-os-btn" id="dl-win" data-os="win" href="#" download>
+          <span>⊞ Windows</span>
+          <small>Verbatim-Studio-win.exe</small>
+        </a>
+        <a class="btn btn-outline download-os-btn" id="dl-linux" data-os="linux" href="#" download>
+          <span>🐧 Linux</span>
+          <small>Verbatim-Studio-linux.AppImage</small>
+        </a>
+      </div>
+      <p id="download-version-note" class="download-version-note"></p>
+      <form id="waitlist-form" class="waitlist-form">
+        <label for="waitlist-email" data-i18n="modalEmailLabel">Notify me when $69 Launch Lifetime Checkout opens:</label>
+        <div class="waitlist-row">
+          <input id="waitlist-email" name="email" type="email" autocomplete="email" required placeholder="you@lawfirm.com" />
+          <button type="submit" class="btn btn-primary" data-i18n="modalSubmit">Notify Me</button>
+        </div>
+        <p id="waitlist-status" class="waitlist-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
