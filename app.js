@@ -5,8 +5,8 @@ const DOWNLOAD_BASE_URL = 'https://verbatim-downloads.ninefruits.work/latest';
 // Optional: Once you upload the v3 promo videos to YouTube, paste the embed URLs here
 // (e.g. 'https://www.youtube.com/embed/YOUR_VIDEO_ID') to render YouTube iframes instead of local MP4s.
 const YOUTUBE_EMBED_URLS = {
-  en: '',
-  ko: '',
+  en: 'https://www.youtube.com/embed/wD-lnFh2IEg',
+  ko: 'https://www.youtube.com/embed/qF46g05Hq70',
 };
 
 const LOCAL_VIDEO_URLS = {
