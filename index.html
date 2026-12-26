@@ -304,14 +304,14 @@
       </div>
     </section>
 
-    <!-- Pricing Preview (No Payment Integration Yet) -->
+    <!-- Pricing -->
     <section class="section" id="pricing">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow" data-i18n="priceEyebrow">SIMPLE, HONEST PRICING</span>
           <h2 data-i18n="priceTitle">Own It Forever, or Start with an Annual Plan</h2>
           <p data-i18n="priceSub">
-            Same full Pro workbench across macOS, Windows, and Linux. Checkout activation is launching soon — try the Free Demo today.
+            Same full Pro workbench across macOS, Windows, and Linux. Instant license key delivery via Polar.sh — or try the Free Demo first.
           </p>
         </div>
 
@@ -341,9 +341,15 @@
               <li data-i18n="tierLife3">Unlimited DOCX (line numbers), PDF &amp; TXT exports</li>
               <li data-i18n="tierLife4">Up to 3 personal devices · v1.x updates included</li>
             </ul>
-            <button type="button" class="btn btn-primary pricing-cta" data-tier="Pro Lifetime ($69)" data-i18n="tierSoonCta">
-              Get Early Access (Checkout Soon)
-            </button>
+            <a
+              href="https://buy.polar.sh/polar_cl_jNBAm4gFj637C4oajuAalDFvamSCexhyX6AWR0YuQmp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-i18n="tierLifeCta"
+            >
+              Buy Lifetime ($69)
+            </a>
           </article>
 
           <article class="price-card">
@@ -355,9 +361,15 @@
               <li data-i18n="tierAnn2">All major &amp; minor updates included while active</li>
               <li data-i18n="tierAnn3">Cancel anytime · 30% student &amp; academic discount</li>
             </ul>
-            <button type="button" class="btn btn-outline pricing-cta" data-tier="Pro Annual ($39/yr)" data-i18n="tierSoonCta">
-              Get Early Access (Checkout Soon)
-            </button>
+            <a
+              href="https://buy.polar.sh/polar_cl_F5uwDGxYEbHBHrQJhpxgekgtckuMkY3aQRf9S2HqKOM"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+              data-i18n="tierAnnCta"
+            >
+              Subscribe Annual ($39/yr)
+            </a>
           </article>
         </div>
       </div>
@@ -412,16 +424,16 @@
     </div>
   </footer>
 
-  <!-- Native <dialog> for Early Access / Demo Download -->
+  <!-- Native <dialog> for Free Trial Download -->
   <dialog id="demo-dialog" aria-labelledby="demo-dialog-title">
     <div class="dialog-head">
-      <h1 id="demo-dialog-title" data-i18n="modalTitle">Download Free Demo &amp; Early Access</h1>
+      <h1 id="demo-dialog-title" data-i18n="modalTitle">Download Verbatim Studio (Free Trial)</h1>
       <button type="button" class="dialog-close" id="close-demo-dialog" aria-label="Close dialog">✕</button>
     </div>
     <div class="dialog-body">
       <p id="modal-tier-note" class="modal-tier-badge"></p>
       <p data-i18n="modalDesc">
-        Download the Free Trial installer directly for your operating system (includes interactive English Legal &amp; Korean-English demos + 3-minute preview on your own files). Enter a Polar.sh Pro License Key inside the app anytime to unlock unlimited transcription.
+        Download the desktop installer directly for your OS (includes interactive English Legal &amp; Korean-English demos + 3-minute preview on your own files). Enter a Polar.sh Pro License Key inside the app anytime to unlock unlimited transcription.
       </p>
       <div class="download-os-grid">
         <a class="btn btn-outline download-os-btn" id="dl-mac" data-os="mac" href="#" download>
@@ -438,14 +450,26 @@
         </a>
       </div>
       <p id="download-version-note" class="download-version-note"></p>
-      <form id="waitlist-form" class="waitlist-form">
-        <label for="waitlist-email" data-i18n="modalEmailLabel">Notify me when $69 Launch Lifetime Checkout opens:</label>
-        <div class="waitlist-row">
-          <input id="waitlist-email" name="email" type="email" autocomplete="email" required placeholder="you@lawfirm.com" />
-          <button type="submit" class="btn btn-primary" data-i18n="modalSubmit">Notify Me</button>
-        </div>
-        <p id="waitlist-status" class="waitlist-status" role="status" aria-live="polite"></p>
-      </form>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; padding-top:4px;">
+        <a
+          class="btn btn-primary"
+          href="https://buy.polar.sh/polar_cl_jNBAm4gFj637C4oajuAalDFvamSCexhyX6AWR0YuQmp"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="modalBuyLife"
+        >
+          Buy Pro Lifetime ($69) →
+        </a>
+        <a
+          class="btn btn-outline"
+          href="https://polar.sh/ninefruits/portal"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="modalPortal"
+        >
+          Customer Portal
+        </a>
+      </div>
     </div>
   </dialog>
 

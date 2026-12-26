@@ -76,7 +76,7 @@ const I18N = {
     calcLocalSub: '100% private on your hardware',
     priceEyebrow: 'SIMPLE, HONEST PRICING',
     priceTitle: 'Own It Forever, or Start with an Annual Plan',
-    priceSub: 'Same full Pro workbench across macOS, Windows, and Linux. Checkout activation is launching soon — try the Free Demo today.',
+    priceSub: 'Same full Pro workbench across macOS, Windows, and Linux. Instant license key delivery via Polar.sh — or try the Free Demo first.',
     tierFreeName: 'Free Demo',
     tierFreeUnit: 'forever',
     tierFreeDesc: 'Explore the full QA workbench with bundled English Legal & Korean-English audio demos.',
@@ -92,13 +92,14 @@ const I18N = {
     tierLife2: 'Unlimited BYOK (AssemblyAI, Deepgram, OpenAI, Google)',
     tierLife3: 'Unlimited DOCX (line numbers), PDF & TXT exports',
     tierLife4: 'Up to 3 personal devices · v1.x updates included',
+    tierLifeCta: 'Buy Lifetime ($69)',
     tierAnnName: 'Pro Annual',
     tierAnnUnit: '/ year',
     tierAnnDesc: 'Lower upfront cost for thesis research, short-term projects, or trying Pro for a year.',
     tierAnn1: 'Every Pro feature unlocked across Mac, Win & Linux',
     tierAnn2: 'All major & minor updates included while active',
     tierAnn3: 'Cancel anytime · 30% student & academic discount',
-    tierSoonCta: 'Get Early Access (Checkout Soon)',
+    tierAnnCta: 'Subscribe Annual ($39/yr)',
     faqTitle: 'Frequently Asked Questions',
     faq1Q: 'Does Verbatim Studio work on Windows and Linux, or only macOS?',
     faq1A: 'It runs natively on macOS (Apple Silicon & Intel), Windows 10/11, and Linux. All 4 cloud APIs work identically on every OS. For 100% offline local AI, macOS uses Apple Silicon MLX (Metal GPU) or WhisperX, while Windows and Linux use WhisperX (CUDA GPU or CPU) — both with one-click setup in Settings.',
@@ -113,8 +114,8 @@ const I18N = {
     footerCopy: 'Cross-platform desktop transcription & speaker diarization QA workbench for macOS, Windows, and Linux.',
     modalTitle: 'Download Verbatim Studio (Free Trial)',
     modalDesc: 'Download the desktop installer directly for your OS (includes interactive English Legal & Korean-English demos + 3-minute preview on your own files). Enter a Polar.sh Pro License Key inside the app anytime to unlock unlimited transcription.',
-    modalEmailLabel: 'Notify me when $69 Launch Lifetime Checkout opens:',
-    modalSubmit: 'Notify Me',
+    modalBuyLife: 'Buy Pro Lifetime ($69) →',
+    modalPortal: 'Customer Portal',
   },
   ko: {
     brandTag: '데스크톱 녹취 QA 워크벤치',
@@ -177,7 +178,7 @@ const I18N = {
     calcLocalSub: '내 PC에서 100% 비공개 · API 비용 0원',
     priceEyebrow: 'SIMPLE, HONEST PRICING',
     priceTitle: '평생 소유하거나, 부담 없는 연간 플랜으로 시작하세요',
-    priceSub: 'macOS · Windows · Linux 모든 플랫폼에서 동일한 Pro 기능을 제공합니다. 결제 활성화는 곧 오픈 예정이며 지금 무료 데모를 체험하실 수 있습니다.',
+    priceSub: 'macOS · Windows · Linux 모든 플랫폼에서 동일한 Pro 기능을 제공합니다. Polar.sh 결제 즉시 라이선스 키가 발급되며, 무료 데모로 먼저 체험하실 수 있습니다.',
     tierFreeName: '무료 데모 (Free Demo)',
     tierFreeUnit: '무료',
     tierFreeDesc: '번들된 영문 법률·한영 회의록 음성 데모로 워크벤치 전체 기능을 바로 체험하세요.',
@@ -193,13 +194,14 @@ const I18N = {
     tierLife2: '4대 상용 API (BYOK) 무제한 연동',
     tierLife3: '여백 줄번호 DOCX · PDF · TXT 무제한 내보내기',
     tierLife4: '개인 기기 최대 3대 활성화 · v1.x 업데이트 포함',
+    tierLifeCta: '평생 사용권 구매 ($69)',
     tierAnnName: 'Pro 연간 구독',
     tierAnnUnit: '/ 년',
     tierAnnDesc: '논문 인터뷰·단기 프로젝트·부담 없이 먼저 써보고 싶은 분께 적합한 플랜입니다.',
     tierAnn1: 'Mac · Windows · Linux 모든 Pro 기능 해제',
     tierAnn2: '구독 기간 중 모든 메이저/마이너 최신 버전 자동 포함',
-    tierAnn3: '언제든 해지 가능 · 학생/연구자 30% 할인 예정',
-    tierSoonCta: '오픈 알림 신청 (결제 준비 중)',
+    tierAnn3: '언제든 해지 가능 · 학생/연구자 30% 할인 지원',
+    tierAnnCta: '연간 구독 시작 ($39/년)',
     faqTitle: '자주 묻는 질문',
     faq1Q: 'Mac 전용인가요? Windows와 Linux에서도 사용할 수 있나요?',
     faq1A: '아니요, macOS(Apple Silicon & Intel), Windows 10/11, Linux를 모두 지원합니다. 4대 상용 API는 모든 OS에서 동일하게 동작하며, 100% 오프라인 로컬 모드는 Mac에서 Apple Silicon MLX 또는 WhisperX, Windows/Linux에서는 WhisperX(CUDA GPU/CPU)를 원클릭 설치로 바로 사용할 수 있습니다.',
@@ -214,8 +216,8 @@ const I18N = {
     footerCopy: 'macOS · Windows · Linux를 지원하는 멀티 플랫폼 오프라인 & BYOK 녹취 QA 워크벤치.',
     modalTitle: 'Verbatim Studio 무료 체험판 다운로드',
     modalDesc: '사용 중인 운영체제용 설치 파일을 바로 내려받으세요(영문 법률·한영 회의록 데모 포함 + 내 파일 3분 무료 체험). 결제 후 발급받은 Polar.sh 라이선스 키를 앱에 입력하면 즉시 무제한 Pro 버전으로 전환됩니다.',
-    modalEmailLabel: '$69 런칭 특가 결제 오픈 알림 받기:',
-    modalSubmit: '알림 신청',
+    modalBuyLife: 'Pro 평생 사용권 구매 ($69) →',
+    modalPortal: '고객 포털',
   },
 };
 
@@ -442,8 +444,6 @@ function setupModal() {
   const dialog = document.getElementById('demo-dialog');
   const tierNote = document.getElementById('modal-tier-note');
   const closeBtn = document.getElementById('close-demo-dialog');
-  const form = document.getElementById('waitlist-form');
-  const statusEl = document.getElementById('waitlist-status');
 
   const openModal = (tierLabel) => {
     tierNote.textContent = tierLabel
@@ -451,7 +451,6 @@ function setupModal() {
         ? `선택한 플랜: ${tierLabel}`
         : `Selected plan: ${tierLabel}`
       : '';
-    statusEl.textContent = '';
     if (!dialog.open) dialog.showModal();
   };
 
@@ -474,22 +473,6 @@ function setupModal() {
   });
   dialog.addEventListener('pointerup', (e) => {
     if (pressedOutside && isOutside(e)) dialog.close();
-  });
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const email = new FormData(form).get('email');
-    if (!email) return;
-    try {
-      const existing = JSON.parse(localStorage.getItem('verbatim-waitlist') || '[]');
-      existing.push({ email, at: new Date().toISOString() });
-      localStorage.setItem('verbatim-waitlist', JSON.stringify(existing));
-    } catch {}
-    statusEl.textContent =
-      currentLang === 'ko'
-        ? `감사합니다! ${email} 주소로 런칭 및 $69 특가 소식을 보내드리겠습니다.`
-        : `Thanks! We’ll notify ${email} as soon as installers & the $69 launch deal go live.`;
-    form.reset();
   });
 }
 
